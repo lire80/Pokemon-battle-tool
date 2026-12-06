@@ -1,5 +1,5 @@
 {
   "version": "1.0.0",
   "download_url": "https://github.com/USER/REPO/releases/latest",
-  "notes": "把这里换成本次更新的内容。\n例如：\n· 新增双打对战\n· 新增检查更新功能\n· 修复若干问题"
+  "notes": "1、增加了连击流武道熊师，蕾冠王骑黑马的样子等一个宝可梦的其他形态/n2、增加了连续攻击/n3、修复了鳞射不能加速度的bug"
 }
